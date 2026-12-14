@@ -1,0 +1,30 @@
+{
+  "title": "Hybrid B-Spline + AES Image Encryption",
+  "upload_type": "software",
+  "description": "Python and Jupyter implementations of an image encryption experiment combining key-dependent discrete B-spline pixel permutation, reversible nonlinear bidirectional diffusion, and AES-128-CBC. The software includes differential tests, key-sensitivity analysis, and ablation experiments on grayscale images from BSDS500.",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Raheem, Mariam",
+      "affiliation": "College of Communication Engineering, University of Technology- Iraq"
+    },
+    {
+      "name": "Al-janabi, Mohammed Ahmed",
+      "affiliation": "College of Communication Engineering, University of Technology- Iraq"
+    },
+    {
+      "name": "Algburi, Mohaimen Q.",
+      "affiliation": "College of Communication Engineering, University of Technology- Iraq"
+    },
+    {
+      "name": "Muhi, Ayman N.",
+      "affiliation": "College of Communication Engineering, University of Technology- Iraq"
+    }
+  ],
+  "keywords": [
+    "Image encryption",
+    "B-spline",
+    "AES-128-CBC",
+    "Python"
+  ]
+}
