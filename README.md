@@ -1,5 +1,7 @@
 # Hybrid B-Spline + AES Image Encryption
 
+[![Zenodo DOI for v1.0.0](https://zenodo.org/badge/DOI/10.5281/zenodo.25213901.svg)](https://doi.org/10.5281/zenodo.25213901)
+
 Research implementation of image encryption using a key-dependent discrete B-spline pixel permutation, reversible nonlinear bidirectional diffusion, and AES-128-CBC. Domain-separated HKDF-SHA256 derives material from a 256-bit master key. Normal encryption generates a fresh random IV.
 
 ## Authors
